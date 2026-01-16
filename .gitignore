@@ -1,0 +1,5 @@
+#Modules
+node_modules
+
+#Variaveis de ambiente
+.env
